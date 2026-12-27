@@ -6,6 +6,9 @@ A small Python CLI that looks for possible credentials in local source and confi
 
 Requires Python 3.9 or later. From this directory:
 
+> **Windows:** type `python` where these examples say `python3`. The Python
+> installer puts `python` and `py` on PATH, not `python3`.
+
 ```sh
 python3 secretscan.py /path/to/your/project
 python3 secretscan.py /path/to/your/project/.env --json
